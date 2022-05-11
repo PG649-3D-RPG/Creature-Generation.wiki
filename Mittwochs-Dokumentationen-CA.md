@@ -33,8 +33,6 @@
 * 3D Engine nicht ausgreift
     * Keine guten Argumente -> Abgelehnt
 
-#### Weiteres
-* 
 
 ## Neue Fragen
 * Wie sehr wollen wir generalisieren
