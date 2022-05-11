@@ -15,9 +15,10 @@
 * 30 Mio durchläufe im Default
     * Könnten mehr sein
     * ![](https://media.discordapp.net/attachments/971782228524802118/973957213599186965/unknown.png?width=1574&height=905)
-    * Default Walker Skript könnte mit anpassen auch schon in die Richtung gehen, wo die PG hin will (ist sehr Modular)
-        * Wir müssen gucken, wie wir mit generieten Agent-Skripten umgehen wollen (Transforms von Armen, Beine nicht hardcoden )
-    * versteckter Oriantation Cube in der Creature-Mitte stabiliziert Training laut Unity-ML-Framework
+* Timescale als Command Line Argument, laut Entwicklern mit 1-100 ähnlich gute Ergebnisse -> schnellere Physik mit ggf. minimalen Fehlern
+* Default Walker Skript könnte mit anpassen auch schon in die Richtung gehen, wo die PG hin will (ist sehr Modular)
+    * Wir müssen gucken, wie wir mit generieten Agent-Skripten umgehen wollen (Transforms von Armen, Beine nicht hardcoden )
+* versteckter Oriantation Cube in der Creature-Mitte stabiliziert Training laut Unity-ML-Framework
 
 #### Unreal
 * Wir werden Joints haben
@@ -43,3 +44,13 @@
 ## Aufgaben bis nächste
 * Nils und Niklas ML-Agents mit Walker einrichten/zum laufen bekommen
 * Rest: Eigenes ML-Agents Project hochziehen
+* [Reusable Skills Paper](https://arxiv.org/abs/2205.01906) angucken
+
+## Besprechung mit anderer Gruppe / mit allen
+* Art der Generalisierung
+    * Ein Knopf -> Generierung einer Creature + automatisches Trainieren des Bewegungsmusters
+        * eine Agent Klasse, die mit verschiedenen Creatures funktioniert
+    * Anpassung der Agent Klasse an spezielle, vorher generierte Creatures
+* Struktur einer Creature
+    * Wie die Walker Klasse / das Walker GameObject nur generalisierter
+        * Dynamische Strukturen für Arme / Beine / etc.
