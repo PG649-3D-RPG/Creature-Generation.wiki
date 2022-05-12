@@ -52,3 +52,5 @@
 * Struktur einer Creature
     * Wie die Walker Klasse / das Walker GameObject nur generalisierter
         * Dynamische Strukturen für Arme / Beine / etc.
+
+- []
