@@ -7,7 +7,8 @@
 <details>
 
 ## Treffen 18.05.2022
-
+<details>
+<summary> Protokoll </summary>
 ### Anwesenheit:
 #### Creature Generator
 * - [x] Jona
@@ -48,3 +49,4 @@
 * Dynamische marching cubes Implementierung
 * Wahrscheinlichkeitsverteilungen ausprobieren
 * Transforms/Joints aus L-System
+<details>
