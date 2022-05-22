@@ -1,4 +1,4 @@
-# Protokoll Computer Animation
+# Protokoll Creature Generation
 
 ## Treffen 11.05.2022
 <details>
