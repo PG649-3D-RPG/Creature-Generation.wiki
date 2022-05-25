@@ -55,3 +55,39 @@
 * Transforms/Joints aus L-System
 
 </details>
+
+## Treffen 25.05.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Kay
+* - [ ] Leonard
+* - [ ] Markus
+* - [ ] Mathieu
+* - [x] Thomas
+* - [x] Tom
+
+### Besprechung von den letzten Themen
+#### Timeline
+* Vorläufige Timeline besprochen: Inhalte und Tutorial zum Benutzen
+
+#### Issue-Fortschritt
+* Aus L-System werden skeletons und joins erstellt, fällt aber noch auseinander; Noch kein kontakt zu computer animation
+* Skeletal Embedding Methods: Inspiration aus Computer animation Vorlesung, 2 Methoden; Gedanken machen für eine voll-automatische Methode
+* L-System wird visualisiert per Segment class; Ersetzungen funktionieren noch nicht
+* (geringe Priorität) - Einzelne Kugeln sind im mesh sichtbar, versuchen zu lösen, aber nicht so wichtig
+
+## Neue Fragen 
+### Extern - Besprechung mit anderer Gruppe
+* Creature Animation Gruppe Bescheid geben, dass skeleton noch nicht fertig ist
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+#### Bis nächste Woche
+* Skelett für Creature Animation
+* Issues abarbeiten
+
+</details>
