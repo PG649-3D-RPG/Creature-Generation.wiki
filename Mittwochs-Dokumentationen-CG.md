@@ -75,7 +75,7 @@
 * Vorläufige Timeline besprochen: Inhalte und Tutorial zum Benutzen
 
 #### Issue-Fortschritt
-* Aus L-System werden skeletons und joins erstellt, fällt aber noch auseinander; Noch kein kontakt zu computer animation
+* Aus L-System werden skeletons und joins erstellt, fällt aber noch auseinander; Noch kein Kontakt zur Creature Animation Gruppe
 * Skeletal Embedding Methods: Inspiration aus Computer animation Vorlesung, 2 Methoden; Gedanken machen für eine voll-automatische Methode
 * L-System wird visualisiert per Segment class; Ersetzungen funktionieren noch nicht
 * (geringe Priorität) - Einzelne Kugeln sind im mesh sichtbar, versuchen zu lösen, aber nicht so wichtig
