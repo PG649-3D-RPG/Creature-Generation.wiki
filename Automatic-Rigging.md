@@ -9,11 +9,11 @@
 * Die existierende Implementierung ist unter dem Namen "Pinnocchio" hier zu finden: https://github.com/pmolodo/Pinocchio
 * Basierend auf Pinocchio eine etwas jüngere Version für Kinect: https://github.com/DomainFlag/automatic-rigging-animation
 
-### 2 main steps:
+### 2 Main Steps:
 #### Skeleton Embedding
 * Formulierung als Optimierungsproblem: "Berechne die Joints-Positionen sodass das (reduzierte) Skelett so gut wie möglich in das Character-Mesh passt und so nah wir nur möglich am original Skelett dran bleibt"
 * Um bei dem Skeletal Embedding zu helfen können/sollten den Joints Attribute zugeordnet werden, falls gewisse Joints z.B. symmetrisch sein sollten, oder falls es sich um Fuß-Joints handelt, sodass diese möglichst weit unten angeordnet werden.
-* Diskretisierung: (um die DoF'S zu reduzieren)
+* Diskretisierung: (um die DoF'S zu reduzieren und den Algorithmus effizient arbeiten zu lassen)
   * Distanz-Feld
   * Approximierung der Medial-Fläche
   * Sphere Packing
@@ -22,7 +22,7 @@
  * Nach diesem Schritt entsteht ein Graph G = (V, E) in welches das Skelett embedded werden muss
    * Das Skelett liegt hier als Baum mit s joints vor
 * Nun Berechnung der Joint-Positionen des Skeletts innerhalb des Meshes mit Hilfe der Minimierung einer Penalty-Function.
-  * Diese Penalty-Function
+  * Hier kommen Ansätze wie Maximum Margin, Laplace-Diffusion und eine sog. A*-Heuristik/-Algorithmus zum Einsatz
 
 
 #### Skin Attachmenet
