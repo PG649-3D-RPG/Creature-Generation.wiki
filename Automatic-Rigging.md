@@ -2,7 +2,7 @@
 
 ## Automatic Rigging and Animation of 3D Characters | by Ilya Baran & Jovan Popovi´c
 * Gegeben ein Character-Mesh und ein Skelett, passt der Algorithmus das Skelett an das Mesh an und verbindet es mit dem Mesh.
-### Annahmen: 
+##### Annahmen: 
 * 1.
 * 2.
 * 3.
