@@ -7,6 +7,7 @@
   * Zumindest annähernd muss das Character-Mesh dieselbe Orientierung und Pose wie das Skelett haben.
   * Das Character-Mesh muss etwa so proportioniert wie das Skelett sein.
 * Die existierende Implementierung ist unter dem Namen "Pinnocchio" hier zu finden: https://github.com/pmolodo/Pinocchio
+* Basierend auf Pinocchio eine etwas jüngere Version für Kinect: https://github.com/DomainFlag/automatic-rigging-animation
 
 ### 2 main steps:
 #### Skeleton Embedding
