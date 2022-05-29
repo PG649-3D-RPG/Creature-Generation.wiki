@@ -10,14 +10,15 @@
 
 ### 2 main steps:
 #### Skeleton Embedding
-* Formulierung als Optimierungsproblem: 
-* Diskretisierung:
+* Formulierung als Optimierungsproblem: "Berechne die Joints-Positionen sodass das (reduzierte) Skelett so gut wie möglich in das Character-Mesh passt und so nah wir nur möglich am original Skelett dran bleibt"
+* Diskretisierung: (um die DoF'S zu reduzieren)
   * Distanz-Feld
   * Approximierung der Medial-Fläche
   * Sphere Packing
   * Graph-Construction
 ![Automatic Rigging](https://user-images.githubusercontent.com/85756247/170868331-ed2ebd68-39cb-44e0-b705-0eb0d0836bc2.png)
  * Nach diesem Schritt entsteht ein Graph G = (V, E) in welches das Skelett embedded werden muss
+   * Das Skelett liegt hier als Baum mit s joints vor
 
 
 * Berechnung der Joint-Positionen des Skeletts innerhalb des Meshes mit Hilfe der Minimierung einer Error-Function/Penalty-Function.
