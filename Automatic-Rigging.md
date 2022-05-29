@@ -37,12 +37,17 @@
   * Es wird die Gleichgewichts-Temperatur (Definition dessen auf Seite 6) für alle Vertices auf dem Character-Mesh abhängig von Knochen i bestimmt.
 
 
-### Result
+### Ergebnisse & Qualität
 * Für 13 von 16 Testergebnissen war der Pinocchio-Algorithmus erfolgreich. 
 * Bei 3 der Tests (7, 10, 13) musste jeweils ein zusätzlicher Hinweis dem Algorithmus entgegengekommen werden, sodass dann aber auch bei diesen 3 Tests richtige Ergebnisse gefolgt sind
 ![Automatic Rigging](https://user-images.githubusercontent.com/85756247/170882110-483ad43b-83d1-42ff-996e-b5948ab225a9.png)
-
-
+   * "Problemmacher": zu dünne Gelenke des Meshes, sodass der Graph hier "disconnected" ist
+   * Joints 2 Grades (Knie, Ellbögen, etc.) sind oftmals innerhalb des Meshes bzw. Gelenkes falsch platziert -> Das Paper gibt an keine bekannte Lösung dafür erkannt zu haben, da Gelenke in unterschiedlichen Szenarien unterschiedlich dick sein können
+   * Weiterhin sind Probleme von Pinocchio anhand des Materials der Charaktere zu erkennen, wie z.B. bei Röcken oder Rüstungen: Nicht nur im Bezug auf das Skeleton-Embedding aber auch auf das Movement, welches hier den Materialen nicht gerecht wird
+#### Performance
+* Zu der Zeit des Papers hat die Ausführung von Pinocchio laut Quelle auf einen Character unter einer Minute gedauert
+* Die meiste Performance wurde durch den Diskretisierungsschritt (Berechnung des Distanz-Feldes (?)) des Skeleton-Embeddings verloren.
+![Automatic Rigging](https://user-images.githubusercontent.com/85756247/170883848-b076507c-1704-4119-9157-1ad9a87fae38.png)
 
 
 
