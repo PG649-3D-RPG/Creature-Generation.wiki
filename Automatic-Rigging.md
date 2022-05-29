@@ -44,6 +44,7 @@
    * "Problemmacher": zu dünne Gelenke des Meshes, sodass der Graph hier "disconnected" ist
    * Joints 2 Grades (Knie, Ellbögen, etc.) sind oftmals innerhalb des Meshes bzw. Gelenkes falsch platziert -> Das Paper gibt an keine bekannte Lösung dafür erkannt zu haben, da Gelenke in unterschiedlichen Szenarien unterschiedlich dick sein können
    * Weiterhin sind Probleme von Pinocchio anhand des Materials der Charaktere zu erkennen, wie z.B. bei Röcken oder Rüstungen: Nicht nur im Bezug auf das Skeleton-Embedding aber auch auf das Movement, welches hier den Materialen nicht gerecht wird
+
 #### Performance
 * Zu der Zeit des Papers hat die Ausführung von Pinocchio laut Quelle auf einen Character unter einer Minute gedauert
 * Die meiste Performance wurde durch den Diskretisierungsschritt (Berechnung des Distanz-Feldes (?)) des Skeleton-Embeddings verloren.
