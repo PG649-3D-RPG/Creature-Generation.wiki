@@ -22,7 +22,8 @@
  * Nach diesem Schritt entsteht ein Graph G = (V, E) in welches das Skelett embedded werden muss
    * Das Skelett liegt hier als Baum mit s joints vor
 * Nun Berechnung der Joint-Positionen des Skeletts innerhalb des Meshes mit Hilfe der Minimierung einer Penalty-Function.
-  * Hier kommen Ansätze wie Maximum Margin, Laplace-Diffusion und eine sog. A*-Heuristik/-Algorithmus zum Einsatz
+  * Hier kommen folgende Ansätze zum Einsatz: wie , Laplace-Diffusion und eine sog. A*-Heuristik/-Algorithmus 
+    * Maximum Margin
 
 
 #### Skin Attachmenet
