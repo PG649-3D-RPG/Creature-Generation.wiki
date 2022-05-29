@@ -2,11 +2,12 @@
 
 ## Automatic Rigging and Animation of 3D Characters | by Ilya Baran & Jovan Popovi´c
 
-### 
-#### 
+### 2 main steps:
+#### Skeleton Embedding
 
-### 
+#### Skin Attachmenet
 * Platzhalter-Stichpunkt
+
 
 ### 
 #### Platzhalter-Überschrift
