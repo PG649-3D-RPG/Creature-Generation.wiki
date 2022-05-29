@@ -10,6 +10,8 @@
 
 ### 2 main steps:
 #### Skeleton Embedding
+* Formulierung als Optimierungsproblem: 
+* Diskretisierungsschritt: Warum?
 * Berechnung der Joint-Positionen des Skeletts innerhalb des Meshes mit Hilfe der Minimierung einer Error-Function/Penalty-Function.
 
 #### Skin Attachmenet
