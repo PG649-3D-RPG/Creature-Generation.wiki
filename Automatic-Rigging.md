@@ -47,6 +47,7 @@
 #### Performance
 * Zu der Zeit des Papers hat die Ausführung von Pinocchio laut Quelle auf einen Character unter einer Minute gedauert
 * Die meiste Performance wurde durch den Diskretisierungsschritt (Berechnung des Distanz-Feldes (?)) des Skeleton-Embeddings verloren.
+
 ![Automatic Rigging](https://user-images.githubusercontent.com/85756247/170883848-b076507c-1704-4119-9157-1ad9a87fae38.png)
 
 
