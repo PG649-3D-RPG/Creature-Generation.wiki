@@ -31,7 +31,17 @@
 #### Skin Attachmenet
 * Zwar ist nun das Skelett innerhalb des Character-Meshes platziert, jedoch noch völlig disconnected von diesem -> Skin Attachment, welches nun die Deformation des Skeletts auf das Character-Mesh überträgt
 * Dies wurde in dem Paper mit Linear-Blend-Skinning umgesetzt, die einfachste Variante des Skinnings, jedoch auch die naivste und somit Fehleranfälligste.
-  * Alternative wäre zwar z.B. Inverse Kinematics, jedoch würde für uns definitv LBS als erster Ansatz ausreichen um eine Basisfunktionalität zu bieten.
+  * Alternative wäre zwar z.B. Inverse Kinematics, jedoch würde für uns definitv LBS als erster Ansatz ausreichen um eine Basisfunktionalität zu bieten -> später kann man es immer noch schön/er machen
+* Das Finden der Weights w:
+  * Vorstellen der Knochen als Hitzekörper: am momentan betrachteten Knochen i ist Temperatur 1, an allen anderen 0
+  * Es wird die Gleichgewichts-Temperatur (Definition dessen auf Seite 6) für alle Vertices auf dem Character-Mesh abhängig von Knochen i bestimmt.
+
+
+### Result
+* Für 13 von 16 Testergebnissen war der Pinocchio-Algorithmus erfolgreich. 
+* Bei 3 der Tests (7, 10, 13) musste jeweils ein zusätzlicher Hinweis dem Algorithmus entgegengekommen werden, sodass dann aber auch bei diesen 3 Tests richtige Ergebnisse gefolgt sind
+![Automatic Rigging](https://user-images.githubusercontent.com/85756247/170882110-483ad43b-83d1-42ff-996e-b5948ab225a9.png)
+
 
 
 
