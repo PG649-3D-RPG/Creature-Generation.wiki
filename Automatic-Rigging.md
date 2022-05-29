@@ -1,7 +1,7 @@
 # 2 Ansätze des Automatic Rigging
 
 ## Automatic Rigging and Animation of 3D Characters | by Ilya Baran & Jovan Popovi´c
-
+test
 ### 2 main steps:
 #### Skeleton Embedding
 
