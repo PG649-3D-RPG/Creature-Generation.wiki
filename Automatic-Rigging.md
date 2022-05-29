@@ -29,7 +29,8 @@
 
 
 #### Skin Attachmenet
-* Platzhalter-Stichpunkt
+* Zwar ist nun das Skelett innerhalb des Character-Meshes platziert, jedoch noch völlig disconnected von diesem -> Skin Attachment
+* 
 
 
 
