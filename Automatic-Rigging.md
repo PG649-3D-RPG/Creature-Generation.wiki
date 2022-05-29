@@ -6,16 +6,22 @@
   * Das Character-Mesh bildet die Boundary und ist ein geschlossenes Volumen.
   * Zumindest annähernd muss das Character-Mesh dieselbe Orientierung und Pose wie das Skelett haben.
   * Das Character-Mesh muss etwa so proportioniert wie das Skelett sein.
-* Die existente Implementierung ist unter dem Namen "Pinnocchio" hier zu finden: https://github.com/pmolodo/Pinocchio
+* Die existierende Implementierung ist unter dem Namen "Pinnocchio" hier zu finden: https://github.com/pmolodo/Pinocchio
 
 ### 2 main steps:
 #### Skeleton Embedding
 * Formulierung als Optimierungsproblem: 
-* Diskretisierungsschritt: Warum?
+* Diskretisierung:
+  * Distanz-Feld
+  * Approximierung der Medial-Fläche
+  * Sphere Packing
+  * Graph-Construction
+![Automatic Rigging](https://user-images.githubusercontent.com/85756247/170868331-ed2ebd68-39cb-44e0-b705-0eb0d0836bc2.png)
 * Berechnung der Joint-Positionen des Skeletts innerhalb des Meshes mit Hilfe der Minimierung einer Error-Function/Penalty-Function.
 
 #### Skin Attachmenet
 * Platzhalter-Stichpunkt
+
 
 
 
