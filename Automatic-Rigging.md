@@ -17,7 +17,11 @@
   * Sphere Packing
   * Graph-Construction
 ![Automatic Rigging](https://user-images.githubusercontent.com/85756247/170868331-ed2ebd68-39cb-44e0-b705-0eb0d0836bc2.png)
+ * Nach diesem Schritt entsteht ein Graph G = (V, E) in welches das Skelett embedded werden muss
+
+
 * Berechnung der Joint-Positionen des Skeletts innerhalb des Meshes mit Hilfe der Minimierung einer Error-Function/Penalty-Function.
+
 
 #### Skin Attachmenet
 * Platzhalter-Stichpunkt
