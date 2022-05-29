@@ -29,8 +29,9 @@
 
 
 #### Skin Attachmenet
-* Zwar ist nun das Skelett innerhalb des Character-Meshes platziert, jedoch noch völlig disconnected von diesem -> Skin Attachment
-* 
+* Zwar ist nun das Skelett innerhalb des Character-Meshes platziert, jedoch noch völlig disconnected von diesem -> Skin Attachment, welches nun die Deformation des Skeletts auf das Character-Mesh überträgt
+* Dies wurde in dem Paper mit Linear-Blend-Skinning umgesetzt, die einfachste Variante des Skinnings, jedoch auch die naivste und somit Fehleranfälligste.
+  * Alternative wäre zwar z.B. Inverse Kinematics, jedoch würde für uns definitv LBS als erster Ansatz ausreichen um eine Basisfunktionalität zu bieten.
 
 
 
