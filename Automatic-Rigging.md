@@ -6,7 +6,7 @@
   * Das Character-Mesh bildet die Boundary und ist ein geschlossenes Volumen.
   * Zumindest annähernd muss das Character-Mesh dieselbe Orientierung und Pose wie das Skelett haben.
   * Das Character-Mesh muss etwa so proportioniert wie das Skelett sein.
-* Die existende Implementierung ist unter dem Namen "Pinnocchio" hier zu finden: https://github.com/pmolodo/Pinocchio
+* Die existente Implementierung ist unter dem Namen "Pinnocchio" hier zu finden: https://github.com/pmolodo/Pinocchio
 
 ### 2 main steps:
 #### Skeleton Embedding
