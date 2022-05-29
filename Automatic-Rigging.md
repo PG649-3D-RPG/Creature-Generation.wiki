@@ -3,9 +3,9 @@
 ## Automatic Rigging and Animation of 3D Characters | by Ilya Baran & Jovan Popovi´c
 * Gegeben ein Character-Mesh und ein Skelett, passt der Algorithmus das Skelett an das Mesh an und verbindet es mit dem Mesh.
 * Annahmen: 
-  * test
-  * 2. test
-  * 3. test
+  * Das Character-Mesh bildet die Boundary und ist ein geschlossenes Volumen.
+  * Zumindest annähernd muss das Character-Mesh dieselbe Orientierung und Pose wie das Skelett haben.
+  * Das Character-Mesh muss etwa so proportioniert wie das Skelett sein.
 
 ### 2 main steps:
 #### Skeleton Embedding
