@@ -35,6 +35,7 @@
 * Das Finden der Weights w erfolgt durch die **Bone Heat Method**:
   * Vorstellen der Knochen als Hitzekörper: am momentan betrachteten Knochen i ist Temperatur 1, an allen anderen 0 -> somit würde z.B. Vertex j in Bezug auf Knochen i das Weight w_j,i = 1 zugeordnet bekommen, für alle anderen Knochen w_j,i = 0
   * Es wird eine sog. Equilibrium-Temperature (Definition auf Seite 6) für alle Vertices auf dem Character-Mesh abhängig von Knochen i bestimmt.
+  * Aus dem Code die umgestellte Formel von Seite 6: w = A^-1 (HI/D)
 
 
 ### Ergebnisse & Qualität
