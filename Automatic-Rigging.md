@@ -32,8 +32,8 @@
 * Zwar ist nun das Skelett innerhalb des Character-Meshes platziert, jedoch noch völlig disconnected von diesem -> Skin Attachment, welches nun die Deformation des Skeletts auf das Character-Mesh überträgt
 * Dies wurde in dem Paper mit Linear-Blend-Skinning umgesetzt, die einfachste Variante des Skinnings, jedoch auch die naivste und somit Fehleranfälligste.
   * Alternative wäre zwar z.B. Inverse Kinematics, jedoch würde für uns definitv LBS als erster Ansatz ausreichen um eine Basisfunktionalität zu bieten -> später kann man es immer noch schön/er machen
-* Das Finden der Weights w:
-  * Vorstellen der Knochen als Hitzekörper: am momentan betrachteten Knochen i ist Temperatur 1, an allen anderen 0
+* Das Finden der Weights w erfolgt durch die **Bone Heat Method**:
+  * Vorstellen der Knochen als Hitzekörper: am momentan betrachteten Knochen i ist Temperatur 1, an allen anderen 0 -> somit würde z.B. Vertex j in Bezug auf Knochen i das Weight w_j,i = 1 zugeordnet bekommen, für alle anderen Knochen w_j,i = 0
   * Es wird die Gleichgewichts-Temperatur (Definition dessen auf Seite 6) für alle Vertices auf dem Character-Mesh abhängig von Knochen i bestimmt.
 
 
