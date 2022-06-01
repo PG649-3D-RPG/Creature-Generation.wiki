@@ -91,3 +91,48 @@
 * Issues abarbeiten
 
 </details>
+
+
+## Treffen 01.06.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [x] Mathieu
+* - [x] Thomas
+* - [x] Tom
+
+### Besprechung von den letzten Themen
+
+#### Issue-Fortschritt
+* Mathiu's Experiment: Metaballs vllt ungeeignet weil zu groß
+* L-Systems können Skeletons mit Segmenten generieren
+* Segmente sind jetzt mit Joints verbunden 
+* Visualisierung mit Capsules, Metaball-Mesh noch nicht eingebunden
+* LSystem: Input String muss sinnvoll randomisiert werden
+* Automatic Rigging: Skeleton Embedding und Skin Attachment vs. Bounded Biharmonic Weights
+* Improve metaball placement along segments: mit Verteilung bauen
+* Convert project into Unity Package: noch nicht bearbeitet
+* Evaluation of Probability Function: wird nicht weiter verfolgt
+* MeshGenerator dynamically change properties: fast fertig
+* Trial Creation based on Symmetry: wird nicht weiter verfolgt
+
+## Neue Fragen 
+### Extern - Besprechung mit anderer Gruppe
+* Wie sollen Segmente getagged werden? Arme/Beine identifizieren
+* Wie sollen Joint Bewegungen begrenzt werden?
+* Wer mit Aufgaben fertig ist: Welt generieren? Entscheidung über ungefähres Aussehen der Welt?
+* Konzept wie "Shadow of the Colossus"? Nur ein Boss pro Level weniger Rechenaufwand um Level zu laden.
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+#### Bis nächste Woche
+* Issues abarbeiten
+* Thomas & Leonard: hat Unity bereits System für Skin Attachment? Oder hat Lehrstuhl eins? (pmp-library) 
+
+</details>
