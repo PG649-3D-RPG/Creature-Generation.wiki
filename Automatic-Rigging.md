@@ -57,5 +57,10 @@
 ## Bounded Biharmonic Weights for Real-Time Deformation | by Alec Jacobson & Ilya Baran & Jovan Popović & Olga Sorkine
 * Annahmen:
    * Die Weights sollen Shape-Aware sein: 
-   * ![Automatic Rigging](https://user-images.githubusercontent.com/85756247/171360478-4ae72fec-6c49-40fc-a40d-143f24a3fc84.png)
+     ![Automatic Rigging](https://user-images.githubusercontent.com/85756247/171360478-4ae72fec-6c49-40fc-a40d-143f24a3fc84.png)
+   * Weights sollen nicht negativ sein
+   * Weights sollen sich zu 1 aufzsummieren (partition of unity), usw... 
+* libigl ist anscheinend eine Bibliothek welche sich auf (3D) Geometrie und Animation spezialisiert: https://libigl.github.io/
+   * Tutorial: https://libigl.github.io/tutorial/#bounded-biharmonic-weights
+   * Implementierung der Bounded biharmonic Weights in libigl: https://github.com/libigl/libigl/blob/main/tutorial/403_BoundedBiharmonicWeights/main.cpp
 
