@@ -55,3 +55,7 @@
 
 
 ## Bounded Biharmonic Weights for Real-Time Deformation | by Alec Jacobson & Ilya Baran & Jovan Popović & Olga Sorkine
+* Annahmen:
+   * Die Weights sollen Shape-Aware sein: 
+   * ![Automatic Rigging](https://user-images.githubusercontent.com/85756247/171360478-4ae72fec-6c49-40fc-a40d-143f24a3fc84.png)
+
