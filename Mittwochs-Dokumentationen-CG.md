@@ -136,3 +136,48 @@
 * Thomas & Leonard: hat Unity bereits System für Skin Attachment? Oder hat Lehrstuhl eins? (pmp-library) 
 
 </details>
+
+## Treffen 08.06.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [x] Mathieu
+* - [x] Thomas
+* - [x] Tom
+
+### Besprechung von den letzten Themen
+#### Besprechung der Issues
+* Skeleton L System Generation
+	* Liste der Animation Gruppe wurde abgearbeitet
+	* Ein fertiges Skeleton für die Animation Gruppe erstellt und als Package geschickt
+	* API-Diskussion:
+		* An jedem Knochen Kategorie und Indizes
+		* Oberster Knochen enthält Dictionary von Kategorien auf Knochen
+* Package aus dem Projekt erstellt
+* L-System y-Rotation funktioniert (ist aber kein Spiegel)
+* Metaballs along segment:
+	* Variation Parameter hinzugefügt
+
+## Neue Fragen 
+### Extern - Besprechung mit anderer Gruppe
+* Unity Skeleton benutzen oder nicht?
+* Package aus dem gesamten Projekt erstellen?
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+#### (Bis nächste Woche | 2 Wochen | 1 Monat)
+* L System Skeleton Generation
+	* Obersten Knoten des Skeletons fixen
+	* ? Unity Skeleton in generiertes Skeleton embedden
+	* L-System Drehung global / Mirroring Abschnitt hinzufügen
+	* Metaball Mesh auf das Skeleton
+		* Root Knoten mit Metaball Mesh als Ganzes
+* Alternativer Ansatz zum LSystem zur Skeleton Generation (parametrisch)
+* Skeleton und Mesh verknüpfen
+</details>
