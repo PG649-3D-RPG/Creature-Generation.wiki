@@ -208,12 +208,6 @@
     * -> Nein (nach gemeinsamer Donnerstags-Besprechung am 09.06.2022)
 
 
-## Neue Fragen 
-### Intern
-* 
-### Extern - Besprechung mit anderer Gruppe
-* 
-
 ## Aufgaben bis nächste Woche
 ### Kurzfristig
 #### (Bis nächste Woche | 2 Wochen | 1 Monat)
