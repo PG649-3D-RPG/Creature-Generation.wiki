@@ -199,7 +199,6 @@
 
 
 ### Besprechung von den letzten Themen
-#### Platzhalter-Überschrift
 * Skeleton und Mesh verknüpfen:
     * Erste naive Methode implementiert
 * Alternativer Ansatz zum LSystem zur Skeleton Generation (parametrisch)
