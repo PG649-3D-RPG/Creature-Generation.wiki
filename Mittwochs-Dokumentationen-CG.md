@@ -181,3 +181,49 @@
 * Alternativer Ansatz zum LSystem zur Skeleton Generation (parametrisch)
 * Skeleton und Mesh verknüpfen
 </details>
+
+
+## Treffen 15.06.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [x] Mathieu
+* - [x] Thomas
+* - [x] Tom
+
+
+### Besprechung von den letzten Themen
+#### Platzhalter-Überschrift
+* Skeleton und Mesh verknüpfen:
+    * Erste naive Methode implementiert
+* Alternativer Ansatz zum LSystem zur Skeleton Generation (parametrisch)
+    * Jona: erster Ansatz mit Segmenten
+* Unity Skeleton in generiertes Skeleton embedden?
+    * -> Nein (nach gemeinsamer Donnerstags-Besprechung am 09.06.2022)
+
+
+## Neue Fragen 
+### Intern
+* 
+### Extern - Besprechung mit anderer Gruppe
+* 
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+#### (Bis nächste Woche | 2 Wochen | 1 Monat)
+* L System Skeleton Generation
+    * Obersten Knoten des Skeletons fixen
+* Alternativer Ansatz zum LSystem zur Skeleton Generation (parametrisch)
+    * Nächster Schritt: ausgehend von den Segmenten Joints und Bones erzeugen
+    * Mesh/Metaball-Function fix
+* Skeleton und Mesh verknüpfen:
+    * Bone Heat Method implementieren
+    * Momentane naive Methode ergänzen/verschönern
+* Stochastic L-System 
+</details>
