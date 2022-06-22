@@ -224,6 +224,7 @@
 ## Treffen 22.06.2022
 <details>
 <summary> Protokoll </summary>
+
 ### Anwesenheit:
 #### Creature Generator
 * - [x] Jona
