@@ -225,6 +225,7 @@
 <details>
 <summary> Protokoll </summary>
 ### Anwesenheit:
+#### Creature Generator
 * - [x] Jona
 * - [x] Kay
 * - [x] Leonard
