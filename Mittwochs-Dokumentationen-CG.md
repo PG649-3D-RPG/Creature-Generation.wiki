@@ -221,7 +221,7 @@
 * Stochastic L-System 
 </details>
 
-## Treffen Creature Generator 22.06.2022
+## Treffen 22.06.2022
 <details>
 <summary> Protokoll </summary>
 ### Anwesenheit:
@@ -235,7 +235,6 @@
 
 
 ### Besprechung von den letzten Themen
-#### Platzhalter-Überschrift
 * oberster Knoten von Skeleton (fast) gefixt
 * Metaball Placement funtioniert
 * Boneheat Method - Noch nicht fertig implementiert (Nächste Woche)
