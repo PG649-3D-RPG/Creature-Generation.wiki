@@ -220,3 +220,39 @@
     * Momentane naive Methode ergänzen/verschönern
 * Stochastic L-System 
 </details>
+
+## Treffen Creature Generator 22.06.2022
+<details>
+<summary> Protokoll </summary>
+### Anwesenheit:
+* - [x] Jona
+* - [x] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [x] Mathieu
+* - [x] Thomas
+* - [x] Tom
+
+
+### Besprechung von den letzten Themen
+#### Platzhalter-Überschrift
+* oberster Knoten von Skeleton (fast) gefixt
+* Metaball Placement funtioniert
+* Boneheat Method - Noch nicht fertig implementiert (Nächste Woche)
+* stochastic l-system - "alles broken"
+* dual quaternion skinning - kann erst mit richtigen Weights getestet werden
+
+
+## Neue Fragen 
+### Intern
+* Augen etc. anbringen (per ray-cast an Oberfläche setzen)
+* Mesh collider(beschränkt?) oder Collider pro Bone
+### Extern - Besprechung mit anderer Gruppe
+* oberster Knoten von Skeleton - Probleme?
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+#### (Bis nächste Woche | 2 Wochen | 1 Monat)
+* Boneheat Method
+* Parametric Creature Skeleton
+</details>
