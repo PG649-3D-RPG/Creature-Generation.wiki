@@ -257,3 +257,48 @@
 * Boneheat Method
 * Parametric Creature Skeleton
 </details>
+
+## Treffen 29.06.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [X] Jona
+* - [X] Kay
+* - [X] Leonard
+* - [X] Markus
+* - [ ] Mathieu
+* - [X] Thomas
+* - [X] Tom
+
+### Organisatorisches
+* shared google calendar => E-Mail Adressen der Google Accounts an Thomas
+
+### Besprechung von den letzten Themen
+* Root Bone entfernen => fertig
+* Editor Konfigurator für Alternativen Ansatz => Issue erstellt
+* Problem:  Zur Laufzeit generierte Meshes sind im Prefab nicht enthalten
+* Bone Heat Method übersetzt => muss eingebunden und getestet werden
+* Augen => fast fertig
+* Merging der Pull Requests
+
+#### Issues
+* Parametric Creature Skeleton => Einschränkungen der Joints über Bone Kategorien + richtiges Gewicht
+* Dual Quaternion Skinning => ohne richtige Weights nicht zu testen => Warten auf Bone Heat Method
+* Stochastisches Lsystem fix => nicht ganz fertig
+* Alternative Parametric generation Method => nach korrekter Skelett-Generierung mehr Customization hinzufügen
+* Skeletal Embedding Methods (Weight Calculation) => Status unbekannt/warten
+
+## Neue Fragen 
+### Intern
+* Status der Bone Heat Method
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+#### (Bis nächste Woche | 2 Wochen | 1 Monat)
+* Neues Skelett ohne root Knoten an Creature Animation Gruppe schicken
+### Langfristig
+* Konsolidieren von temporären Szenen
+* Allgemeine Testszene entwickeln
+</details>
