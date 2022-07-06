@@ -305,7 +305,7 @@
 
 
 
-## Treffen 6.7.2022
+## Treffen 06.07.2022
 <details>
 <summary> Protokoll </summary>
 
