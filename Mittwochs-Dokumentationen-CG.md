@@ -302,3 +302,54 @@
 * Konsolidieren von temporären Szenen
 * Allgemeine Testszene entwickeln
 </details>
+
+
+
+## Treffen 6.7.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [X] Jona
+* - [X] Kay
+* - [X] Leonard
+* - [X] Markus
+* - [X] Mathieu
+* - [X] Thomas
+* - [X] Tom
+
+### Organisatorisches
+* Google-Kalender: alle müssen noch Urlaubs-Zeiträume eintragen
+
+### Besprechung von den letzten Themen
+* Collider an das Mesh anpassen. CapsuleCollider werden noch nicht auf richtige Größe gesetzt.
+* Bone Heat method: Probleme mit Raycast für Bone Visibility und Matrix-solver.
+* Entscheidung für viele Random Creatures
+* Editor Konfiguration: angepasst an Markus' Änderungen
+* stochastic L-System ist auf dev-branch
+* Skelet ohne Root Bone wurde an Aniumator Gruppe geschickt
+
+#### Issues
+* Gemeinsame Test-Scene erstellen wo alle System gemeinsam getestet werden.
+* Wiki Artikel über Bone Koordinatensysteme.
+* Fix capsule meshes in Assembler => wird noch gefixt
+* Port L-System skeleton generaton => an neuen Code angepasst aber noch nicht fertig
+* Fill in Limit-Tables for Biped and Quadrupeds
+* Add DefaultRotation to AttachmentHint => erledigt
+* Determine limb and bone indices in SkeletonAssembler => muss noch implementiert werden
+* Import/Export LSystem Settings und Automate Prefab generation
+* Bone Heat Method: teilweise fertig (siehe oben)
+
+## Neue Fragen 
+### Intern
+* 
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+#### (Bis nächste Woche | 2 Wochen | 1 Monat)
+* 
+### Langfristig
+* Konsolidieren von temporären Szenen
+* Allgemeine Testszene entwickeln
+</details>
