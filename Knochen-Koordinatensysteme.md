@@ -2,7 +2,7 @@ Konventionen für die Koordinatensysteme einzelner Knochen.
 
 # Begriffe
  * Proximal / Distal: Entlang eines Knochens, der Körpermitte näher (Proximal) oder ferner (Distal).
- * Ventral / Dorsal: Relativ zum Koerper nach vorne gerichtet (Ventral) bzw. nach hinten gerichtet (Vorsal).
+ * Ventral / Dorsal: Relativ zum Koerper nach vorne gerichtet (Ventral) bzw. nach hinten gerichtet (Dorsal).
 
 Siehe [hier](https://en.wikipedia.org/wiki/Anatomical_terms_of_location) für Details.
 
