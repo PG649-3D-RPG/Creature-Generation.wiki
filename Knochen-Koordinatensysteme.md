@@ -19,7 +19,7 @@ Im lokalen Koordinatensystem entspricht sie der Z-Achse und wird von Unitys Tran
 Die Ventral Axis zeigt in Richtung der Vorderseite des Knochens. Was die Vorderseite eines Knochens ist, ist Definitionssache.
 Im lokalen Koordinatensystem enstricht die Ventral-Axis der Y-Achse und wird von Unitys Transform-Gizmo als gruener Pfeil gezeigt.
 
-## Later Axis
+## Lateral Axis
 Die Lateral Axis steht senkrecht auf den beiden vorherigen Achsen und zeigt damit in links/rechts Richtung relativ zum Knochen.
 Im lokalen Koordinatensystem entspricht sie der X-Achse und wird von Unitys Transform-Gizmo als gruener Pfeil gezeigt.
 
