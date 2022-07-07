@@ -13,3 +13,8 @@
 * Beginnen am Ende des Hüft- bzw. Schultergelenks
 * 4 Knochen pro Bein (orientiert an [allgemeinem Vierbeiner Modell](https://www.researchgate.net/publication/29603905_Morphable_model_of_quadrupeds_skeletons_for_animating_3D_animals), lässt sich aber auch noch anpassen)
 * Momentan gerade nach unten generiert - fehlen noch geeignete default rotations, da nicht alle Teile komplett durchgestreckt sein sollten, siehe Bild. Auch der Torso muss teilweise noch rotiert werden, damit auch bei unterschiedlich langen Beinen alle den Boden berühren
+
+# Parameter
+![image](https://user-images.githubusercontent.com/31225163/177785026-3438d378-1855-40f1-8184-7ed849ac1422.png)
+
+Die Längen und Dicken der einzelnen Teile lässt sich dann über Parameter einstellen, random seed lässt sich auch einstellen
