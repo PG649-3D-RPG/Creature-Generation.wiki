@@ -353,3 +353,43 @@
 * Konsolidieren von temporären Szenen
 * Allgemeine Testszene entwickeln
 </details>
+
+
+
+## Treffen 13.07.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Kay
+* - [ ] Leonard
+* - [x] Markus
+* - [ ] Mathieu
+* - [x] Thomas
+* - [x] Tom
+
+### Organisatorisches
+
+
+### Inhalt
+* Besprechung/Meinungsabfrage zu gekuerztem Jour Fixe
+* Durchgehen der Issues
+    * Neue Issues
+        * Schultern fuer Zweibeiner (#64)
+        * Import / Export fuer Parametrische Einstellungen (#65)
+        * Bone Subkategorien in BoneDefinition aufnehmen (#66)
+* Code Review
+
+### Besprechung von den letzten Themen
+* Collider an Metaball-Mesh anpassen
+    * Sieht gut aus
+    * Noch Probleme mit ueberlappenden Collidern
+
+
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+* Vierbeiner für Animationsgruppe
+</details>
