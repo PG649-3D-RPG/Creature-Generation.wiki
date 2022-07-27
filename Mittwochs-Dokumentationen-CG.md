@@ -393,3 +393,56 @@
 ### Kurzfristig
 * Vierbeiner für Animationsgruppe
 </details>
+
+
+## Treffen 27.07.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [ ] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [ ] Mathieu
+* - [x] Thomas
+* - [ ] Tom
+
+### Organisatorisches
+* Status-Quo
+    * Aktualisierung in 2 Wochen
+* Google-Kalender Einträge
+    * Alle eingetragen
+* Frequenz der treffen in der VLfreienzeit
+    * CG-Gruppe trifft sich nun auch alle 2 Wochen (dieselbe Woche wie auch das Donnerstags Jour-Fixe)
+* Muster für unsere Abgabe
+    * Falls jemand Zeit hat, schonmal anfangen
+
+### Besprechung von den letzten Themen
+
+#### <span style="color:blue"> 3.1 Human-Creature & Animation (Experimenting) </span>
+* Creature mit 1 Segment für Hüfte und Schultern geschickt (Status Quo, auf Feedback wird gewartet)
+    * Verbesserungsvorschlag von CA: Bei Kopf fehlt Collider
+    * Oberster Torso-Knochen am Kopf und nicht an den Schultern befestigt -> Ändern!
+
+#### <span style="color:blue"> 3.2 Terraingenerierung </span>
+* Mit Obstacles (Wände) von der CA Gruppe, wenn jemand damit anfängt, Nils fragen
+
+#### <span style="color:blue"> 3.3 Bone Heat Method </span>
+* Mathieu: Matrix Solver fehlt noch
+* Leonard: Bone Visibility Methode finden (Fertig)
+
+#### <span style="color:blue"> 3.4 Vierbeiner </span>
+* Notwendigkeit für Füße? Beides ausprobieren
+    * ML-Agents Vierbeiner hat Kugeln als Füße
+    * Trotzdem erstmal ohne Füße versuchen
+
+
+
+### Kurzfristige Aufgaben
+* Vierbeiner Creature an die CA Gruppe schicken
+* Doppelten Collider aus dem Mesh rausnehmen
+* Beine seitlich beweglich machen, momentan nur nach vorne hinten
+</details>
+
