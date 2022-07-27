@@ -423,8 +423,11 @@
 
 #### <span style="color:blue"> 3.1 Human-Creature & Animation (Experimenting) </span>
 * Creature mit 1 Segment für Hüfte und Schultern geschickt (Status Quo, auf Feedback wird gewartet)
-    * Verbesserungsvorschlag von CA: Bei Kopf fehlt Collider
+* Bisheriges Feedback:
+    * Bei Kopf fehlt Collider
     * Oberster Torso-Knochen am Kopf und nicht an den Schultern befestigt -> Ändern!
+    * Doppelten Collider aus dem Mesh rausnehmen
+    * Beine seitlich beweglich machen, momentan nur nach vorne hinten
 
 #### <span style="color:blue"> 3.2 Terraingenerierung </span>
 * Mit Obstacles (Wände) von der CA Gruppe, wenn jemand damit anfängt, Nils fragen
