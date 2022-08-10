@@ -496,7 +496,6 @@ Warten auf feedback von animator bzgl. Interface von Markus
 * Notwendigkeit für Füße? Beides ausprobieren
     * ML-Agents Vierbeiner hat Kugeln als Füße 
     * Trotzdem erstmal ohne Füße versuchen (momentaner/erster Versuch bis Feedback kommt)
-* 
 
 #### <span style="color:blue"> 4: Issues besprochen </span>
 
