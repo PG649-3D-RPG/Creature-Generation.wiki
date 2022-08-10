@@ -449,3 +449,60 @@
 * Beine seitlich beweglich machen, momentan nur nach vorne hinten
 </details>
 
+
+
+## Treffen 11.05.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [ ] Mathieu
+* - [x] Thomas
+* - [x] Tom
+
+
+Warten auf feedback von animator bzgl. Interface von Markus
+
+### Organisatorisches
+* Status Quo durchgegangen
+    * World-Generation (Kay & Tom) mitaufgenommen
+    * Neues Repository World Generator erstellt
+* L-System Ansatz nicht weiterverfolgt
+    * Alternativansatz von Jona (Stand jetzt) der GoTo
+* Markus Mittwochs Termin mit den Animators durchgesprochen und diesbezüglich das neue Interface
+* Markus: nun für Release unseres Codes an die Animator zuständig
+* Changelog beim Mergen von Änderungen auf dev-Branch mitberücksichtigen
+
+### Besprechung von den letzten Themen
+#### <span style="color:blue"> 3.1 Human-Creature & Animation (Experimenting) </span>
+* s. https://md.fachschaften.org/rxRyZxOTTS-_tbb1asH28A?view#
+* Nach Interface-Ansatz von Markus nun warten auf Feedback der Animator
+
+#### <span style="color:blue"> 3.2 World Generation (Kay & Tom) </span>
+* Mit Obstacles (Wände) von der CA Gruppe, wenn jemand damit anfängt, Nils fragen
+* Space Partition Method (Kay hat angefangen)
+
+#### <span style="color:blue"> 3.3 Bone Heat Method </span>
+* Mathieu: Matrix Solver fehlt noch
+    * Übergangslösung von Leonard (Temporär)
+* Leonard: Bone Visibility Methode finden (Fertig)
+
+#### <span style="color:blue"> 3.4 Vierbeiner </span>
+* Notwendigkeit für Füße? Beides ausprobieren
+    * ML-Agents Vierbeiner hat Kugeln als Füße 
+    * Trotzdem erstmal ohne Füße versuchen (momentaner/erster Versuch bis Feedback kommt)
+* 
+
+#### <span style="color:blue"> 4: Issues besprochen </span>
+
+#### <span style="color:blue"> 5: Pull-Requests durchgegangen </span>
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+* Jona ToDo: Code für Quadruped Vierbeiner Creature für die CA Gruppe aktualisieren
+</details>
