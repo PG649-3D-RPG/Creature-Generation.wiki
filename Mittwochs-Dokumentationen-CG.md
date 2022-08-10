@@ -451,7 +451,7 @@
 
 
 
-## Treffen 11.05.2022
+## Treffen 10.08.2022
 <details>
 <summary> Protokoll </summary>
 
