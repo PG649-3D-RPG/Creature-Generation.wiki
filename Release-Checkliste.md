@@ -3,5 +3,6 @@
 3. Ensure the project builds when importing dev into different project
 3. Increment version number in package.json
 4. Write changelog in CHANGELOG.md
-5. Commit and Tag
+5. Commit package.json and CHANGELOG.md
 6. Merge to main
+7. Tag merge commit as release
