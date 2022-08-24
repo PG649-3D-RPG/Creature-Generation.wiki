@@ -505,3 +505,40 @@ Warten auf feedback von animator bzgl. Interface von Markus
 ### Kurzfristig
 * Jona ToDo: Code für Quadruped Vierbeiner Creature für die CA Gruppe aktualisieren
 </details>
+
+## Treffen 24.08.2022
+<details>
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [ ] Mathieu
+* - [x] Thomas
+
+
+### Organisatorisches
+* Reminder: Changelog mit pushen
+* Abschlussbericht Struktur - wie im Repository vorgegeben
+### Besprechung von den letzten Themen
+#### Animator Interface
+* Keine großen Änderungswünsche
+* Probleme mit Creatures über Issues
+
+#### Bone Heat Method
+* Noch kein fertiger Matrix Solver
+* Fortschrit bei Mathieu?
+* Eigen3 einbinden (Leonard)
+
+#### Vierbeiner
+* Können generiert werden
+* Warten auf Feedback
+
+## Neue Fragen 
+### Extern - Besprechung mit anderer Gruppe
+* Vierbeiner Joint Limits
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+* Issues weiter abarbeiten
+</details>
