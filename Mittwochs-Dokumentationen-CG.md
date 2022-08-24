@@ -508,6 +508,8 @@ Warten auf feedback von animator bzgl. Interface von Markus
 
 ## Treffen 24.08.2022
 <details>
+<summary> Protokoll </summary>
+
 ### Anwesenheit:
 #### Creature Generator
 * - [x] Jona
