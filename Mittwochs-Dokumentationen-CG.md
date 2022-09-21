@@ -544,3 +544,82 @@ Warten auf feedback von animator bzgl. Interface von Markus
 ### Kurzfristig
 * Issues weiter abarbeiten
 </details>
+
+
+## Treffen 7.09.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [ ] Markus
+* - [ ] Mathieu
+* - [x] Thomas
+
+
+### Organisatorisches
+* Reminder: Changelog mit pushen
+* Abschlussbericht Struktur - wie im Repository vorgegeben
+### Besprechung von den letzten Themen
+#### Animator Interface
+* Keine großen Änderungswünsche
+* Probleme mit Creatures über Issues
+
+#### Bone Heat Method
+* Matrix Solver mit Eigen3 (cpp plugin)
+* Probleme mit Matrix da doppelte vertices => index map dynamisch erstellen
+* Viele Performance optimierungen nötig. ~10-15 min in single core aktuell.
+* CMake Script muss auf jeder Platform separat kompiliert werden.
+
+#### Vierbeiner
+* Warten auf Feedback
+
+#### Issues
+* 144: fehlt noch für 2-beiner
+* 
+
+## Neue Fragen 
+### Extern - Besprechung mit anderer Gruppe
+* 138: sollte bereits funktionieren. Was genau war das Issue?
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+* Issues weiter bearbeiten
+</details>
+
+
+## Treffen 21.09.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [x] Mathieu
+* - [x] Thomas
+
+### Besprechung von den letzten Themen
+#### Creature Generation
+* Kein neues Feedback
+#### Bone Heat
+* Doppelte Mesh Indices gelöst
+* Matrix nicht positiv definit
+    * Vielleicht degenerierte Vertices, Löcher im Mesh
+#### Mesh-Postprocessing
+    * Edge-Map erledigt
+#### Vierbeiner
+    * Kein Fortschritt
+
+### Neue Fragen 
+### Extern - Besprechung mit anderer Gruppe
+* 138: sollte bereits funktionieren. Was genau war das Issue?
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+* Issues weiter bearbeiten
+* In Aufgabenteilung für Zwischenbericht eintragen
+</details>
