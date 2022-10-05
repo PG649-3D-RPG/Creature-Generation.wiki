@@ -623,3 +623,38 @@ Warten auf feedback von animator bzgl. Interface von Markus
 * Issues weiter bearbeiten
 * In Aufgabenteilung für Zwischenbericht eintragen
 </details>
+
+
+
+## Treffen 05.10.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [ ] Jona
+* - [ ] Leonard
+* - [x] Markus
+* - [x] Mathieu
+* - [x] Thomas
+
+
+### Besprechung von den letzten Themen
+#### Creature Generation
+
+#### Viele Issues geschlossen und geändert
+
+#### Pull Request Leonard
+* Absprachen mit Jona und Mathieu
+
+## Neue Fragen 
+### Intern
+* Bone Heat
+Fortschritt von Leonard
+
+* Mesh Postprocessing
+Fortschritt von Leonard
+
+* Vierbeiner 
+Fortschritt von Jona
+</details>
