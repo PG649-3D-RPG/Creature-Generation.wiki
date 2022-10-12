@@ -658,3 +658,30 @@ Fortschritt von Leonard
 * Vierbeiner 
 Fortschritt von Jona
 </details>
+
+
+## Treffen 12.10.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [ ] Jona
+* - [ ] Leonard
+* - [x] Markus
+* - [ ] Mathieu
+* - [x] Thomas
+
+
+
+### Organisatorisches
+* Offline oder Präsenz?
+* Thomas: Doodle Umfrage einstellen
+
+### Besprechung von den letzten Themen
+* Kein neues Feedback
+* Keine neues Issues
+* Keine neuen Pull-Requests
+</details>
+
+
