@@ -685,3 +685,32 @@ Fortschritt von Jona
 </details>
 
 
+## Treffen 20.10.2022
+<details>
+<summary> Protokoll </summary>
+
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [x] Thomas
+
+
+### Organisatorisches
+#### Platzhalter
+* Treffen: Donnerstag 14:00
+* Neuer grober Zeitplan steht
+
+### Besprechung von den letzten Themen
+#### Platzhalter
+* Default joint limits können im Editor überschrieben werden
+* Anzahl Torso-/Beinknochen kann geändert werden
+
+* Bone Heat Method
+    * pmp läuft jetzt (submodule)
+    * Triangulierung funktioniert nicht/ muss selbst gemacht werden
+
+
+## Neue Fragen
+* warum fliegt wieder manchmal was auseinander
+</details>
