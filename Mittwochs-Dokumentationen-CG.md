@@ -714,3 +714,33 @@ Fortschritt von Jona
 ## Neue Fragen
 * warum fliegt wieder manchmal was auseinander
 </details>
+
+
+## Treffen 3.11.2022
+<details>
+<summary> Protokoll </summary>
+
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [x] Thomas
+
+
+### Organisatorisches
+* Demnächst Meetings zum Einpflegen der Packages
+
+### Letzte Themen
+* Vierbeiner
+    * Anatomisch inspiriert
+    * 3 Segmente pro Bein
+    * 2 Segmentige Beine lernen bereist laufen, 3 Segmentige hoffentlich realistischer
+    * Torso-Winkel vergrößern
+
+* Bone Heat
+    * Raycasting in Metaballs, statt im Mesh
+    * Vielleicht auch Gewichte aus Metaballs holen
+
+* Game
+    * FPS Controller läuft
+</details>
