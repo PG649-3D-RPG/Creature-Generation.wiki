@@ -762,7 +762,7 @@ Fortschritt von Jona
 ### Organisatorisches
 ### Zusammenmergen
 * Markus hat den Status Quo präsentiert;
-    * Kreaturen sind im Verhältnis zum Character noch überdimensional
+    * Kreaturen sind im Verhältnis zum Character noch überdimensional groß
     * Termin mit den Animatorn/World-Generatorn vereinbaren
 
 ### Besprechung von den letzten Themen
