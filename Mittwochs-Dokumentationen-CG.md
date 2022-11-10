@@ -744,3 +744,34 @@ Fortschritt von Jona
 * Game
     * FPS Controller läuft
 </details>
+
+
+## Treffen 10.11.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [x] Thomas
+
+
+
+### Organisatorisches
+### Zusammenmergen
+* Markus hat den Status Quo präsentiert;
+    * Kreaturen sind im Verhältnis zum Character noch überdimensional
+    * Termin mit den Animatorn/World-Generatorn vereinbaren
+
+### Besprechung von den letzten Themen
+* Vorschlag von Leonard:
+* Guten 2- und 4-Beiner Parameter-Preset in den dev-Branch pushen
+    * Für passende Parameter Animator fragen (?)
+* Heat-Bone-Method stagniert;
+    * Für die Arme und Beine einer Creature funktioniert es, allerdings nicht für den Torso
+
+
+### Zu diesem Zeitpunkt offene Issues und Pull-Requests durchgegenangen
+</details>
