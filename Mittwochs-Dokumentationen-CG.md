@@ -775,3 +775,36 @@ Fortschritt von Jona
 
 ### Zu diesem Zeitpunkt offene Issues und Pull-Requests durchgegenangen
 </details>
+
+
+## Treffen 17.11.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [x] Thomas
+
+
+
+### Organisatorisches
+### Zusammenmergen
+* Prefab von Creature Animatorn funktioniert, verfolgt Spieler
+* World Generation noch nicht drin
+
+### Besprechung von den letzten Themen
+* Parameter von Animator Gruppe übernehmen?
+* Zu große Werte in Parametern
+* Schulter Joint Limits machen Probleme
+* Physics Einstellungen gleich halten
+* Schultern/Arme überlappen noch
+
+* Bone Heat Method:
+    * Ray-cast funktioniert
+    * Immer noch Vertices die nicht funktionieren
+    * Problem bei dickeren Stellen im Mesh
+    * Passende (dünne) Kreatur zum Ausprobieren
+</details>
