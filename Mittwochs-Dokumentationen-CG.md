@@ -808,3 +808,37 @@ Fortschritt von Jona
     * Problem bei dickeren Stellen im Mesh
     * Passende (dünne) Kreatur zum Ausprobieren
 </details>
+
+
+## Treffen 24.11.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [x] Thomas
+
+
+
+### Organisatorisches
+### Zusammenmergen
+* Prefab von Creature Animatorn funktioniert, verfolgt Spieler
+* World Generation drin
+
+### Besprechung von den letzten Themen
+* Verschiedene Anpassungen der Creature besprochen
+    * Körperteile können zu “Scheiben” werden
+    * clamping ändern
+    * sinnvolle Parameter finden
+    * Hüfte/Schultern anpassen?
+    * Torso Collider?
+    * Vierbeiner Fix für zu unterschiedliche Beine
+    * Paper nach Hinweisen für bessere Joints durchsuchen
+* Bone-Heat Method
+    * Performance-Optimierungen
+    * Testen mit richtigen Animationen von CA
+    * “Widerstands”-Parameter auf neue Defaults setzen
+</details>
