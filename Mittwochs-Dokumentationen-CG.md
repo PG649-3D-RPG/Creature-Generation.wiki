@@ -842,3 +842,64 @@ Fortschritt von Jona
     * Testen mit richtigen Animationen von CA
     * “Widerstands”-Parameter auf neue Defaults setzen
 </details>
+
+
+## Treffen 08.12.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [x] Thomas
+
+
+## <span style="color:blue"> Organisatorisches </span>
+
+### Unity-Multiple-Thread-Problem
+* Telegram-Gruppe eintreten und dort fragen
+
+### Status-Quo
+* Aktualisierung Anfang nächsten Monats
+
+### Reminder:
+* Changelog mitmergen (ab unreleased)
+* https://keepachangelog.com/en/1.0.0/
+
+### Creature-Parameter
+* Guten 4-Beiner Parameter-Preset in den dev-Branch pushen
+    * Für passende Parameter Animator fragen (?)
+    * Passende Größe bereits konfiguriert
+
+### Creature-Spawn Korrektur (100m über dem Boden)
+
+### Paper: "Sliding Joints" (-> Shock-Absorption) Erwähnung
+* Beim Jour-Fixe mit Animatorn besprechen:
+    * Federkraft setzen
+
+## <span style="color:blue"> Aktuelle Themen revue passieren lassen </span>
+
+
+#### <span style="color:blue"> 1 Human-Creature & Animation (Experimenting) </span>
+* Bisherige Verbesserungsvorschläge: 
+    * s. https://md.fachschaften.org/rxRyZxOTTS-_tbb1asH28A?view# DONE
+    * s. https://md.fachschaften.org/ezaVSBjUQgmHB-VyYjJG-g# DONE
+    * Hinweis vom Generator: Es gibt Überschneidungen zwischen Körperteile: z.B. "Found Penetration between leg_0_1 and hip_0_0" DONE
+    * https://md.fachschaften.org/RYkN4NI5TI6BHSVFxO00zA# DONE
+    * https://md.fachschaften.org/nvPg8j4TSU-wZ_Linmqd_g# DONE
+* Momentan:
+    * https://md.fachschaften.org/FrU7RqTgStOOTND_CDb11A# ToDo
+
+
+#### <span style="color:blue"> 2 Bone Heat Method </span>
+* Alter Stand: https://md.fachschaften.org/Gb_gESphSEWmGuPa6TH8Lw#
+* Momentaner Stand: https://md.fachschaften.org/Xiux9QivTKmM8OyP1vSGDQ#
+
+
+
+## <span style="color:blue"> 3: Issues </span>
+
+## <span style="color:blue"> 4: Pull-Requests </span>
+</details>
