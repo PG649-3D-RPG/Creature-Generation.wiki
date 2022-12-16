@@ -903,3 +903,34 @@ Fortschritt von Jona
 
 ## <span style="color:blue"> 4: Pull-Requests </span>
 </details>
+
+
+## Treffen 15.12.2022
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [x] Thomas
+
+
+### Zusammenmergen
+* Warten auf Antwort wegen Multi-Threading
+* Creatures spawnen immer noch zu hoch
+
+### Besprechung von den letzten Themen
+* Default Joint Limits bleiben gleich (Bis auf Hände)
+
+### Creature Generation
+* Shock absorber implementiert, kann ausprobiert werden
+    * Idealer Spielraum?
+    * 2% momentan
+* Warten auf Rückmeldung zu neuen Collidern
+
+* Bone Heat Method:
+    * Aktueller Stand auf dev
+    * Performance gut genug
+</details>
