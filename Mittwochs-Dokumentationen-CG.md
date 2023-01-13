@@ -934,3 +934,29 @@ Fortschritt von Jona
     * Aktueller Stand auf dev
     * Performance gut genug
 </details>
+
+## Treffen 12.01.2023
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [x] Thomas
+
+
+### Zusammenmergen
+* Weiter keine Antwort wegen Multi-Threading auf Telegram-Gruppe
+* fixed: Creatures spawnen zu hoch
+* Game jetzt mit "Horror-Feeling": dunkle Atmosphäre und Player hat Taschenlampe
+
+### Besprechung von den letzten Themen
+* 4-Beiner im dev-branch funktioniert (auch mit BoneHeat Rigging)
+* Metaballs müssen noch auf die neuen Box-Collider angepasst werden
+* Materials für Creatures funktionieren (keine Texture-Coords)
+* DQ-Skinning geht noch nicht
+* Wollen wir Skin mit richtigen Texturen oder z.B. separaten Farben für Gliedmaßen?
+* Füße sind weiterhin zu klein
+</details>
