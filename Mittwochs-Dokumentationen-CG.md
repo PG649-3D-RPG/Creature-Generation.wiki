@@ -961,4 +961,29 @@ Fortschritt von Jona
 * Füße sind weiterhin zu klein
 </details>
 
+## Treffen 26.01.2023
+<details>
+<summary> Protokoll </summary>
 
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [x] Thomas
+
+### Organisatorisches
+* Textur-Brainstorming am 27.01.2023 nach dem Jour-Fixe
+    * Teilnehmer: Nicolas, Jona, Leonard, Markus, Thomas
+* Shock-Absorption: noch kein Ergebnis/Feedback
+
+### Besprechung von den letzten Themen
+* Shader fertig:
+    * Jeder bone kann nun eigene Farbe besitzen
+        * Zwischen Bones wird interpoliert
+* Hoch aufgelöste Texturen -> höhere Laufzeit
+
+### Issues
+* Keine (relevanten) Issues mehr
+    * Nur noch: "Arm thickness has negative effect on body low"
+</details>
