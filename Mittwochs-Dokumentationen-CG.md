@@ -987,3 +987,27 @@ Fortschritt von Jona
 * Keine (relevanten) Issues mehr
     * Nur noch: "Arm thickness has negative effect on body low"
 </details>
+
+## Treffen 02.02.2023
+<details>
+<summary> Protokoll </summary>
+
+### Anwesenheit:
+#### Creature Generator
+* - [x] Jona
+* - [x] Leonard
+* - [x] Markus
+* - [x] Thomas
+
+
+
+### Organisatorisches
+* Kreaturen ohne Texturen (Vertex Color)
+* Shock absorption?
+
+### Besprechung von den letzten Themen
+* Farben können jetzt für Knochen oder Segments (für world generator) gesetzt werden
+
+### Issues
+* Gute Farben finden
+</details>
